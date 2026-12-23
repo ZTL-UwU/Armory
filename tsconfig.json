@@ -2,13 +2,20 @@
   "compilerOptions": {
     "target": "ESNext",
     "jsx": "react-jsx",
-    "rootDir": "src",
+    "lib": ["esnext"],
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
+    "paths": {
+      "@gtkx/gi/*": ["./node_modules/.gtkx/gi/*/index.d.ts", "./node_modules/.gtkx/gi/*.d.ts"],
+      "@gtkx/jsx/*": ["./node_modules/.gtkx/jsx/*/index.d.ts", "./node_modules/.gtkx/jsx/*.d.ts"]
+    },
     "resolveJsonModule": true,
+    "types": ["node", "react"],
+    "allowArbitraryExtensions": true,
     "strict": true,
-    "outDir": "dist",
+    "noEmit": true,
     "skipLibCheck": true
   },
-  "include": ["src/**/*"]
+  "files": ["node_modules/.gtkx/env.d.ts"],
+  "include": ["src/**/*", "tests/**/*", "gtkx.config.ts", "vitest.config.ts"]
 }

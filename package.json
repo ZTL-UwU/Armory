@@ -1,37 +1,50 @@
 {
   "name": "armory",
   "type": "module",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "private": true,
+  "description": "Control center for ASUS ROG laptops",
+  "author": "ZTL-UwU",
+  "license": "MIT",
+  "homepage": "https://github.com/ZTL-UwU/armory",
+  "engines": {
+    "node": ">=26.7.0"
+  },
   "scripts": {
-    "dev": "gtkx dev src/dev.tsx",
-    "build": "tsc -b",
-    "start": "node dist/index.js",
+    "dev": "gtkx dev",
+    "build": "gtkx build",
+    "start": "node dist/bundle.mjs",
+    "codegen": "gtkx codegen",
+    "typecheck": "gtkx codegen && tsc",
+    "test": "vitest run",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "bundle": "bun scripts/bundle.ts"
+    "deploy": "gtkx deploy"
   },
-  "gtkx": {
-    "appId": "dev.ztluwu.armory"
-  },
+  "trustedDependencies": [
+    "@swc/core",
+    "esbuild"
+  ],
   "dependencies": {
-    "@gtkx/css": "^0.21.0",
-    "@gtkx/ffi": "^0.21.0",
-    "@gtkx/react": "^0.21.0",
-    "consola": "^3.4.2",
-    "react": "^19.2.5"
+    "@gtkx/cairo": "^2.7.1",
+    "@gtkx/components": "^2.7.1",
+    "@gtkx/css": "^2.7.1",
+    "@gtkx/react": "^2.7.1",
+    "@gtkx/runtime": "^2.7.1",
+    "react": "^19.3.1"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^8.2.0",
-    "@eslint-react/eslint-plugin": "^5.6.0",
-    "@gtkx/cli": "^0.21.0",
-    "@types/react": "^19.2.14",
-    "esbuild": "^0.28.0",
-    "eslint": "^10.2.1",
-    "eslint-plugin-react-hooks": "^7.1.1",
-    "eslint-plugin-react-refresh": "^0.5.2",
-    "rolldown": "^1.0.0-rc.18",
-    "tsdown": "^0.21.10",
-    "typescript": "^6.0.3"
+    "@antfu/eslint-config": "^10.0.0",
+    "@eslint-react/eslint-plugin": "^5.30.9",
+    "@gtkx/cli": "^2.7.1",
+    "@gtkx/config": "^2.7.1",
+    "@gtkx/testing": "^2.7.1",
+    "@types/node": "26",
+    "@types/react": "^19.3.4",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "typescript": "6",
+    "vite": "8",
+    "vitest": "5"
   }
 }

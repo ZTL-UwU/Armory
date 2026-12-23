@@ -7,4 +7,13 @@ export default antfu({
     quotes: 'single',
     semi: true,
   },
+  ignores: [
+    '.gtkx',
+    'AGENTS.md',
+    'CLAUDE.md',
+    'build',
+    '**/*.d.xml.ts',
+    'flatpak-repo',
+    'build-dir',
+  ],
 });

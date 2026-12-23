@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="dev.ztluwu.armory" path="/dev/ztluwu/armory/">
+    <key name="window-width" type="i">
+      <default>980</default>
+      <summary>Window width</summary>
+    </key>
+    <key name="window-height" type="i">
+      <default>720</default>
+      <summary>Window height</summary>
+    </key>
+    <key name="run-in-background" type="b">
+      <default>false</default>
+      <summary>Keep running after the window is closed</summary>
+    </key>
+    <key name="automatic-refresh-rate" type="b">
+      <default>false</default>
+      <summary>Set the refresh rate of the built-in display by power source</summary>
+    </key>
+    <key name="keyboard-brightness-ac" type="i">
+      <range min="-1" max="3"/>
+      <default>-1</default>
+      <summary>Keyboard brightness set when AC power is connected, or -1 to leave it</summary>
+    </key>
+    <key name="keyboard-brightness-battery" type="i">
+      <range min="-1" max="3"/>
+      <default>-1</default>
+      <summary>Keyboard brightness set when AC power is disconnected, or -1 to leave it</summary>
+    </key>
+  </schema>
+</schemalist>
